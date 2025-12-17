@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.exe
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Mongoose (downloaded during build)
+src/mongoose.c
+include/mongoose.h
+
+# Logs
+*.log
+
+# Database
+*.sql.gz
